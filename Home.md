@@ -1,4 +1,7 @@
-Welcome to the timeitselfmaybeahack wiki!
+# **Welcome to the timeitselfmaybeahack wiki!**
+
+
+
 function yearmore()
 {
 	var drop_year=curr_year-2002;
